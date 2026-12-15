@@ -1,4 +1,6 @@
 /** ic_ds_* glyphs inlined from @deepseek-ai/dsh-client-ui-primitives (MIT). */
+import type { JSX } from 'react'
+
 interface IconProps {
   size?: number
   className?: string

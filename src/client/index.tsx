@@ -1,6 +1,7 @@
 import type { Context } from '@deepseek-ai/cordis'
 import type * as MonacoApi from 'monaco-editor'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
+import type { JSX } from 'react'
 import { createPortal } from 'react-dom'
 
 import { CLI_EN, CLI_ITEM_EN } from './cli-en.js'

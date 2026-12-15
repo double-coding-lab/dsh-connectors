@@ -9,10 +9,10 @@
 <br>
 
 <div align="center" class="text-center">
-  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.4.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
+  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors"><img alt="GitHub: double-coding-lab/dsh-connectors" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/github.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors/blob/main/LICENSE"><img alt="MIT" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/mit.svg"></a>
-  <img alt="DSH 0.2.x" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
+  <img alt="DSH 0.2-0.3" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
   <a href="https://m8ven.ai/mcp/double-coding-lab-dsh-connectors-jfnisz?s=readme"><img alt="M8ven Verified" src="https://m8ven.ai/badge/mcp/double-coding-lab-dsh-connectors-jfnisz?variant=verified&v=955b3ca7689301855e60e743e343d490" height="20"></a>
 </div>
 
@@ -25,7 +25,7 @@ dsh-connectors 是 DeepSeek Harness 的「连接器」面板。内置 27 个 MCP
 </p>
 
 - 面板通过 `/dsh-connectors/api/*` 调插件宿主，不在浏览器里保存任何令牌。
-- 插件宿主把每个连接注册到 DSH 的 MCP 管理器（`ctx.mcpManager`），由 DSH 负责连接、注册工具与断线恢复；DSH 0.2.3 起工具默认按需加载，OAuth 也交给管理器完成并自动刷新凭据。DSH 0.2.2-rc.1 及更早版本没有管理器，改写成 `dsh-mcp-client` 的 loader 条目。
+- 插件宿主把每个连接注册到 DSH 的 MCP 管理器（`ctx.mcpManager`），由 DSH 负责连接、注册工具与断线恢复；DSH 0.2.3 起（含 0.3）工具默认按需加载，OAuth 也交给管理器完成并自动刷新凭据。DSH 0.2.2-rc.1 及更早版本没有管理器，改写成 `dsh-mcp-client` 的 loader 条目。
 - 三种外部通道：MCP（Streamable HTTP）、旧版 MCP（SSE 桥）、CLI + Skills；OAuth 授权在系统浏览器完成，回调由宿主接收。
 
 ## 界面与演示
@@ -72,7 +72,7 @@ dsh-connectors 是 DeepSeek Harness 的「连接器」面板。内置 27 个 MCP
 
 ## 安装
 
-要求：Node `^22.19.0 || >=24.0.0`，DeepSeek Harness `>=0.2.0-rc.2 <0.3.0`。DSH 0.2.3 起启用按需加载与托管 OAuth；0.2.0-rc.2 到 0.2.2 仍可用，使用插件自管的 OAuth 与全量工具注册。
+要求：Node `^22.19.0 || >=24.0.0`，DeepSeek Harness `>=0.2.0-rc.2 <0.4.0`（在 0.3.0-rc.2 上验证）。DSH 0.2.3 起（含 0.3）启用按需加载与托管 OAuth；0.2.0-rc.2 到 0.2.2 仍可用，使用插件自管的 OAuth 与全量工具注册。
 
 ### DSH Desktop
 

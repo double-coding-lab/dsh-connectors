@@ -239,4 +239,17 @@ async function importOne(service, name, config) {
   assert.equal(h.managed.size, 1)
 }
 
+// DSH 0.3+: tools service no longer exposes schemas(); getAll() lists registered tools
+{
+  const h = makeHarness()
+  await h.service.attachManager(h.manager)
+  h.service.ctx.tools = {
+    getAll: () => [{ name: 'mcp__getall-echo__load_tools', description: 'load' }],
+  }
+  const id = await importOne(h.service, 'getall-echo', { command: 'node', args: ['echo.js'] })
+  const view = await h.service.connect(id)
+  assert.deepEqual(view.tools, ['mcp__getall-echo__load_tools'])
+  assert.equal(view.toolLoading, 'on-demand')
+}
+
 console.log('mcp manager tests passed')

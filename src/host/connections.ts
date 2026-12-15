@@ -122,6 +122,7 @@ interface ManagedRegistration {
 
 interface ToolsFace {
   schemas?: () => Array<{ name?: string; description?: string }>
+  getAll?: () => Array<{ name?: string; description?: string }>
 }
 
 interface StorageDomainFace {
@@ -1547,7 +1548,14 @@ export class ConnectionService {
   }
 
   private toolDetailsFor(serverName: string): ToolInfo[] {
-    const schemas = this.ctx.tools?.schemas?.() ?? []
+    let schemas: Array<{ name?: string; description?: string }> = []
+    try {
+      const tools = this.ctx.tools
+      if (typeof tools?.schemas === 'function') schemas = tools.schemas()
+      else if (typeof tools?.getAll === 'function') schemas = tools.getAll()
+    } catch {
+      schemas = []
+    }
     const prefix = `mcp__${serverName}__`
     return schemas
       .filter(schema => typeof schema.name === 'string' && schema.name.startsWith(prefix))

@@ -9,10 +9,10 @@
 <br>
 
 <div align="center" class="text-center">
-  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.4.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
+  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors"><img alt="GitHub: double-coding-lab/dsh-connectors" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/github.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors/blob/main/LICENSE"><img alt="MIT" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/mit.svg"></a>
-  <img alt="DSH 0.2.x" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
+  <img alt="DSH 0.2-0.3" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
 </div>
 
 dsh-connectors is the **Connectors** panel for DeepSeek Harness. It includes 27 MCP connectors and 6 CLI connectors (DingTalk, Feishu, Tencent Meeting, WeCom, Hugging Face, Agent Mail). OAuth runs in your browser, credentials stay on your machine, and connected tools show up in your conversations.
@@ -24,7 +24,7 @@ dsh-connectors is the **Connectors** panel for DeepSeek Harness. It includes 27 
 </p>
 
 - The panel talks to the plugin host over `/dsh-connectors/api/*`; no token is kept in the browser.
-- The host registers each connection with DSH's MCP manager (`ctx.mcpManager`), so DSH owns the connection, tool registration, and reconnects. On DSH 0.2.3 and later, tools load on demand and OAuth is handled by the manager with automatic credential refresh. DSH 0.2.2-rc.1 and earlier have no manager; there the host writes a `dsh-mcp-client` loader entry instead.
+- The host registers each connection with DSH's MCP manager (`ctx.mcpManager`), so DSH owns the connection, tool registration, and reconnects. On DSH 0.2.3 and later (including 0.3), tools load on demand and OAuth is handled by the manager with automatic credential refresh. DSH 0.2.2-rc.1 and earlier have no manager; there the host writes a `dsh-mcp-client` loader entry instead.
 - Three external paths: MCP over Streamable HTTP, legacy MCP over the SSE bridge, and CLI + Skills. OAuth runs in the system browser and returns to a host callback.
 
 ## UI and demo
@@ -71,7 +71,7 @@ By auth method: OAuth 2.0 (16), API key or token (6), no credentials (5), CLI + 
 
 ## Install
 
-Requirements: Node `^22.19.0 || >=24.0.0`, DeepSeek Harness `>=0.2.0-rc.2 <0.3.0`. On 0.2.3 the manager provides on-demand loading and hosted OAuth; 0.2.0-rc.2 through 0.2.2 still work with the plugin's own OAuth and eager tool registration.
+Requirements: Node `^22.19.0 || >=24.0.0`, DeepSeek Harness `>=0.2.0-rc.2 <0.4.0` (verified on 0.3.0-rc.2). On 0.2.3 and later (including 0.3) the manager provides on-demand loading and hosted OAuth; 0.2.0-rc.2 through 0.2.2 still work with the plugin's own OAuth and eager tool registration.
 
 ### DSH Desktop
 
