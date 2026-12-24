@@ -9,7 +9,7 @@
 <br>
 
 <div align="center" class="text-center">
-  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
+  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.1" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors"><img alt="GitHub: double-coding-lab/dsh-connectors" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/github.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors/blob/main/LICENSE"><img alt="MIT" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/mit.svg"></a>
   <img alt="DSH 0.2-0.3" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
@@ -71,7 +71,7 @@ By auth method: OAuth 2.0 (16), API key or token (6), no credentials (5), CLI + 
 
 ## Install
 
-Requirements: Node `^22.19.0 || >=24.0.0`, DeepSeek Harness `>=0.2.0-rc.2 <0.4.0` (verified on 0.3.0-rc.2). On 0.2.3 and later (including 0.3) the manager provides on-demand loading and hosted OAuth; 0.2.0-rc.2 through 0.2.2 still work with the plugin's own OAuth and eager tool registration.
+Requirements: Node `^22.19.0 || >=24.0.0`, DeepSeek Harness `^0.2.0-rc.2 || ^0.3.0-rc.1` (verified on 0.3.0-rc.5; that host release itself requires Node `^24.22.3 || >=26.13.1`). On 0.2.3 and later (including 0.3) the manager provides on-demand loading and hosted OAuth; 0.2.0-rc.2 through 0.2.2 still work with the plugin's own OAuth and eager tool registration.
 
 ### DSH Desktop
 

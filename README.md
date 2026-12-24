@@ -9,7 +9,7 @@
 <br>
 
 <div align="center" class="text-center">
-  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.0" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
+  <a href="https://www.npmjs.com/package/@double-coding/dsh-connectors"><img alt="npm 0.5.1" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/npm.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors"><img alt="GitHub: double-coding-lab/dsh-connectors" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/github.svg"></a>
   <a href="https://github.com/double-coding-lab/dsh-connectors/blob/main/LICENSE"><img alt="MIT" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/mit.svg"></a>
   <img alt="DSH 0.2-0.3" src="https://raw.githubusercontent.com/double-coding-lab/dsh-connectors/main/assets/readme/badges/dsh.svg">
@@ -72,7 +72,7 @@ dsh-connectors 是 DeepSeek Harness 的「连接器」面板。内置 27 个 MCP
 
 ## 安装
 
-要求：Node `^22.19.0 || >=24.0.0`，DeepSeek Harness `>=0.2.0-rc.2 <0.4.0`（在 0.3.0-rc.2 上验证）。DSH 0.2.3 起（含 0.3）启用按需加载与托管 OAuth；0.2.0-rc.2 到 0.2.2 仍可用，使用插件自管的 OAuth 与全量工具注册。
+要求：Node `^22.19.0 || >=24.0.0`，DeepSeek Harness `^0.2.0-rc.2 || ^0.3.0-rc.1`（在 0.3.0-rc.5 上验证；该版本宿主自身要求 Node `^24.22.3 || >=26.13.1`）。DSH 0.2.3 起（含 0.3）启用按需加载与托管 OAuth；0.2.0-rc.2 到 0.2.2 仍可用，使用插件自管的 OAuth 与全量工具注册。
 
 ### DSH Desktop
 
