@@ -109,9 +109,13 @@ interface ManagedOAuthFlow {
 }
 
 const OFFICIAL_CONNECTORS: Record<string, string> = {
+  dingtalk: '钉钉',
+  feishu: '飞书',
   linear: 'Linear',
   notion: 'Notion',
   'tencent-docs': '腾讯文档',
+  'tencent-meeting': '腾讯会议',
+  wecom: '企业微信',
 }
 
 interface ManagedRegistration {
